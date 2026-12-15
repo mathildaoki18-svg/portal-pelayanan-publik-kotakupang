@@ -1,0 +1,35 @@
+PAKET FINAL KONEKSI ASISTEN AI PORTAL KOTA KUPANG
+
+File:
+1. index.html — file lengkap website dengan URL Worker sudah diisi:
+   https://portal-kupang-ai.istaoki06.workers.dev
+2. worker.js — backend Cloudflare Worker untuk OpenAI Responses API.
+
+CARA MEMASANG:
+A. GITHUB PAGES
+1. Cadangkan/download repository GitHub Anda terlebih dahulu.
+2. Ganti file index.html pada repository dengan index.html dari paket ini.
+3. Jangan mengganti nama file menjadi file lain; tetap index.html.
+4. Commit/push perubahan dan tunggu GitHub Pages selesai memperbarui.
+5. Buka website lalu tekan Ctrl+F5.
+
+B. CLOUDFLARE WORKER
+1. Kode worker.js harus dipasang pada Worker bernama portal-kupang-ai.
+2. Pada Settings > Variables and Secrets > Production pastikan:
+   - Secret OPENAI_API_KEY berisi API key OpenAI yang valid.
+   - Variable ALLOWED_ORIGIN bernilai https://mathildaoki18-svg.github.io
+   - Variable OPENAI_MODEL opsional; jika tidak diisi, kode memakai gpt-6.2-astra.
+3. Setelah perubahan kode/variable, lakukan Deploy.
+
+C. UJI
+Buka:
+https://mathildaoki18-svg.github.io/portalpelayananpublikkotakupang/
+Tanyakan misalnya: "Bagaimana jika KTP-el saya hilang?"
+Lalu lanjutkan pertanyaan terkait untuk menguji konteks percakapan.
+
+CATATAN:
+- File index.html adalah file publik. Tidak ada API key di dalamnya.
+- Jangan memasukkan API key ke GitHub atau mengirimkannya melalui chat.
+- GitHub Pages hanya meng-host frontend; Worker menangani permintaan backend.
+- OpenAI API memiliki penagihan penggunaan terpisah dari langganan ChatGPT.
+- AI dapat keliru; persyaratan administrasi terbaru tetap perlu dikonfirmasi ke instansi resmi.
